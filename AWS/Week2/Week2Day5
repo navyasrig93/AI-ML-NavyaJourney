@@ -1,0 +1,101 @@
+Day 5 - Amazon DynamoDB
+What is Amazon DynamoDB?
+Amazon DynamoDB is a fully managed NoSQL database service provided by AWS.
+
+It stores data using:
+
+Key-Value Pairs
+and supports highly scalable applications.
+
+Key Features
+Fast Performance
+Provides low-latency responses for applications.
+
+Scalability
+Automatically scales to handle increasing workloads.
+
+Serverless
+No infrastructure management is required.
+
+High Availability
+Designed for reliability and fault tolerance.
+
+DynamoDB Benefits
+Highly Scalable
+Fully Managed
+Low Latency
+Flexible Schema
+Serverless Architecture
+DynamoDB vs Amazon RDS
+Amazon RDS	Amazon DynamoDB
+Relational Database	NoSQL Database
+Structured Tables	Flexible Schema
+SQL Queries	No SQL Required
+Fixed Relationships	Key-Value Storage
+Complex Queries	High Scalability
+When to Use Amazon RDS
+Suitable for:
+
+Banking Applications
+HR Systems
+Financial Reporting
+Structured Business Data
+Why?
+Because relationships between tables and structured data are important.
+
+When to Use Amazon DynamoDB
+Suitable for:
+
+Gaming Applications
+E-Commerce Shopping Carts
+User Sessions
+Real-Time Applications
+High-Traffic Web Applications
+Why?
+Because DynamoDB can scale rapidly and handle unpredictable workloads.
+
+DynamoDB in AI/ML
+DynamoDB can store:
+
+User Profiles
+Recommendation Data
+Application Metadata
+Event Tracking Information
+Example Workflow
+Application
+      ↓
+DynamoDB
+      ↓
+Data Collection
+      ↓
+Analytics / Machine Learning
+Key Learning Points
+✅ DynamoDB is a NoSQL database
+
+✅ Uses key-value data structures
+
+✅ Supports automatic scaling
+
+✅ Requires no infrastructure management
+
+✅ Best suited for high-scale, low-latency applications
+
+✅ RDS and DynamoDB serve different business needs
+
+Interview Notes
+What is DynamoDB?
+A fully managed NoSQL database service offered by AWS.
+
+How is DynamoDB different from RDS?
+DynamoDB stores key-value data and uses a flexible schema, while RDS stores data in structured relational tables.
+
+What are the benefits of DynamoDB?
+Fast
+Scalable
+Serverless
+Flexible
+When should DynamoDB be used?
+For applications with high scalability requirements and rapidly changing data.
+
+When should RDS be used?
+For applications that require structured data and complex relationships.
